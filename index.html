@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The official Young Patriots website: founding statements, chapter directory, official accounts, and endorsed candidates.">
+<title>Official Young Patriots Website</title>
+
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.ico">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-mark">YP</span><span><b>YOUNG PATRIOTS</b><small>OFFICIAL NATIONAL WEBSITE</small></span></a>
+  <button class="menu-toggle" aria-label="Open navigation" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
+  <nav class="nav"><a href="founding-documents/">Founding Documents</a><a href="#chapters">Find a Chapter</a><a href="#accounts">Official Accounts</a><a href="#candidates">Endorsed Candidates</a><a href="#meetings">Meetings</a><a class="nav-cta" href="#connect">Get Involved</a></nav>
+</header>
+<main id="home">
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow"><span></span> THE OFFICIAL YOUNG PATRIOTS WEBSITE</div>
+    <h1>Rooted in principle.<br><em>Built by a new generation.</em></h1>
+    <p class="hero-copy">Explore our founding statements, find the organization serving your community, and connect with official Young Patriots accounts across the country.</p>
+    <div class="hero-actions"><a class="btn btn-red" href="#chapters">Find your chapter <span>→</span></a><a class="text-link" href="founding-documents/">Read the founding documents</a></div>
+    <div class="hero-foot"><span>UNITED STATES</span><span class="stars">✦ ✦ ✦</span><span>LOCAL LEADERSHIP · NATIONAL NETWORK</span></div>
+  </div>
+</section>
+<section class="intro section" id="founding">
+  <div class="section-kicker">01 / OUR FOUNDATION</div><div class="section-heading"><h2>Our founding documents.</h2><p>The founding record establishes the organization's shared framework, structure, principles, grievances, and prescriptions.</p></div>
+  <article class="statement-card founding-document-card"><span>ADOPTED DECEMBER 1, 2026</span><h3>The Founding Documents of the Young Patriots</h3><p>Read the complete founding letter and framework online, including all sections of the original eight-page document.</p><a class="btn btn-red" href="founding-documents/">Open founding documents <span>→</span></a></article>
+</section>
+<section class="map-section section" id="chapters">
+  <div class="section-kicker">02 / FIND YOUR COMMUNITY</div><div class="section-heading"><h2>Find your chapter.</h2><p>Select a state to see the verified organizations and official accounts serving that area.</p></div>
+  <div class="map-layout">
+    <div class="map-wrap"><div class="map-topline"><span>UNITED STATES CHAPTER MAP</span><span class="map-key"><i></i> Select a state</span></div><svg id="us-map" viewBox="0 0 975 610" role="img" aria-label="Interactive map of the United States"></svg><div class="map-foot">Select any state on the map to explore its organizations and upcoming meetings.</div></div>
+    <aside class="state-panel" id="state-panel"><div class="panel-placeholder"><span class="panel-star">✦</span><h3>Choose a state</h3><p>Chapter information and official links will appear here.</p></div></aside>
+  </div>
+</section>
+<section class="section directory-section" id="accounts">
+  <div class="section-kicker">03 / OFFICIAL DIRECTORY</div><div class="section-heading"><h2>Official accounts.</h2><p>Find the national, regional, state, county, and city-level organizations in our network.</p></div>
+  <div class="directory-tools"><input id="account-search" type="search" placeholder="Search organizations, states, or cities…" aria-label="Search accounts"><select id="level-filter" aria-label="Filter by organization level"><option value="">All organization levels</option><option>National</option><option>Multi-state region</option><option>State</option><option>County / metro</option><option>City</option></select></div>
+  <div id="account-list" class="account-grid"><p class="muted">Loading official accounts…</p></div>
+  <div class="legend"><span><i class="verified-dot"></i> Verified official account</span><span><i class="endorsed-dot"></i> Endorsed account</span></div>
+</section>
+<section class="candidate-section section" id="candidates">
+  <div class="section-kicker">04 / CANDIDATE ENDORSEMENTS</div><div class="section-heading"><h2>Endorsed candidates.</h2><p>See candidates who have received an official endorsement from the national organization.</p></div>
+  <div id="candidate-list" class="candidate-grid"><div class="empty-state">No candidate endorsements have been published yet.</div></div>
+  <p class="draft-note">Only endorsements formally approved and published by the organization should appear here.</p>
+</section>
+<section class="meetings-section section" id="meetings"><div class="section-kicker">05 / UPCOMING MEETINGS</div><div class="section-heading"><h2>Meet with Young Patriots.</h2><p>Find upcoming gatherings, chapter meetings, and regional events. Select your state on the map to see meetings near you.</p></div><div id="upcoming-meetings" class="meeting-grid"><div class="empty-state">Loading upcoming meetings…</div></div></section>
+<section class="connect-section section" id="connect"><div><div class="section-kicker">06 / GET INVOLVED</div><h2>Build something<br><em>where you live.</em></h2><p>Interested in attending a meeting, starting a chapter, helping lead an existing organization, or submitting an account for verification?</p></div><a class="btn btn-light" href="mailto:info@youngpatriots.example?subject=Young%20Patriots%20inquiry">Contact the national organization <span>→</span></a></section>
+</main>
+<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">YP</span><span><b>YOUNG PATRIOTS</b><small>OFFICIAL NATIONAL WEBSITE</small></span></a><div>© <span id="year"></span> Young Patriots. All rights reserved.</div></footer>
+<script src="assets/d3.min.js"></script>
+<script src="assets/topojson-client.min.js"></script>
+<script src="assets/map-data.js"></script>
+<script src="data/snapshot.js"></script>
+<script src="app.js"></script>
+</body></html>
