@@ -1,1 +1,1 @@
-const siteSnapshot = {"accounts": [{"id": "novus-patriot-pa", "name": "Novus Patriot of PA", "level": "State", "state": "Pennsylvania", "description": "Novus Patriot of PA on X.", "links": [{"label": "X", "url": "https://x.com/YoungPatriotsPA"}]}], "candidates": [], "meetings": []};
+const siteSnapshot = {"accounts": [], "candidates": [], "meetings": []};
